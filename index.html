@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emilio Fuentes — Portafolio</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f3f1ec;--muted:#a5a19a;--line:#292929;--accent:#cdb995;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(calc(100% - 44px),var(--max));margin:auto}
+nav{position:fixed;z-index:20;top:0;left:0;right:0;height:70px;background:rgba(10,10,10,.76);backdrop-filter:blur(12px);border-bottom:1px solid #222}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-size:12px;letter-spacing:.17em;text-transform:uppercase}
+.links{display:flex;gap:26px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.links a:hover{color:var(--fg)}
+.hero{min-height:94vh;display:flex;align-items:flex-end;padding:150px 0 75px}
+.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px}
+h1{font-weight:400;font-size:clamp(54px,9vw,125px);line-height:.88;letter-spacing:-.065em;margin:0;max-width:1050px}
+.hero-foot{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-top:60px}
+.lead{max-width:620px;font-size:18px;line-height:1.55;color:#c9c6bf}.scroll{font-size:10px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+section{padding:105px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:38px}.head h2{font-size:34px;font-weight:400;margin:0;letter-spacing:-.03em}.num{font-size:10px;letter-spacing:.15em;color:var(--muted)}
+.feature{display:grid;grid-template-columns:1.45fr .55fr;gap:18px}.card{min-width:0}.media{aspect-ratio:16/10;background:#151515;border:1px solid var(--line);overflow:hidden;position:relative}.media img,.media video{width:100%;height:100%;object-fit:cover;display:block}.placeholder{display:grid;place-items:center;color:#6f6f6f;font-size:10px;letter-spacing:.17em;text-transform:uppercase}
+.title{font-size:21px;margin:14px 0 5px;font-weight:400}.meta{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid .media{aspect-ratio:4/3}
+.about{display:grid;grid-template-columns:.55fr 1.45fr;gap:70px}.about p{font-size:22px;line-height:1.5;color:#d0cdc6;margin:0}.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:0 35px;margin-top:28px}.skill{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;color:#c1beb7}
+.equipment{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.eq{border-top:1px solid var(--line);padding-top:14px}.eq h3{font-size:15px;font-weight:400;margin:0 0 10px}.eq p{font-size:13px;color:var(--muted);margin:0;line-height:1.7}
+.contact{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:end}.contact h2{font-size:clamp(48px,7vw,92px);line-height:.9;font-weight:400;margin:0;letter-spacing:-.055em}.contact-info{font-size:14px;line-height:2;color:var(--muted)}.contact-info a:hover{color:var(--fg)}
+footer{padding:30px 0;color:#777;font-size:10px;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between}
+@media(max-width:800px){.links{gap:12px}.feature,.about,.contact{grid-template-columns:1fr}.grid,.equipment{grid-template-columns:1fr 1fr}.hero-foot{display:block}.scroll{margin-top:30px}.about{gap:35px}}
+@media(max-width:560px){.wrap{width:min(calc(100% - 28px),var(--max))}.links{display:none}.grid,.equipment,.skills{grid-template-columns:1fr}section{padding:75px 0}.hero{padding-top:120px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav"><a class="brand" href="#">Emilio Fuentes</a><div class="links"><a href="#work">Trabajo</a><a href="#about">Sobre mí</a><a href="#gear">Equipo</a><a href="#contact">Contacto</a></div></div></nav>
+
+<header class="wrap hero">
+<div>
+<div class="eyebrow">Músico · Creador audiovisual · Productor</div>
+<h1>Imagen,<br>música &<br>movimiento.</h1>
+<div class="hero-foot"><p class="lead">Portafolio de proyectos audiovisuales y musicales de Emilio Andrés Fuentes Villarreal. Un espacio para reunir video, fotografía, sonido y proyectos artísticos.</p><div class="scroll">↓ Ver proyectos</div></div>
+</div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+<div class="head"><h2>Proyectos seleccionados</h2><div class="num">01 / Trabajo</div></div>
+<div class="feature">
+<article class="card"><div class="media placeholder">VIDEO PRINCIPAL — COLOCA AQUÍ TU VIDEO</div><div class="title">Título del proyecto</div><div class="meta">Video · Evento / Música · 2026</div></article>
+<article class="card"><div class="media placeholder">FOTO / PROYECTO</div><div class="title">Proyecto destacado</div><div class="meta">Fotografía / Producción</div></article>
+</div>
+<div style="height:45px"></div>
+<div class="grid">
+<article class="card"><div class="media placeholder">VIDEO / FOTO 02</div><div class="title">Proyecto 02</div><div class="meta">Videografía</div></article>
+<article class="card"><div class="media placeholder">VIDEO / FOTO 03</div><div class="title">Proyecto 03</div><div class="meta">Evento cultural</div></article>
+<article class="card"><div class="media placeholder">VIDEO / FOTO 04</div><div class="title">Proyecto 04</div><div class="meta">Proyecto personal</div></article>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">02 / Sobre mí</div><h2>Una mirada musical al audiovisual.</h2></div>
+<div><p>Soy músico y estudiante de Piano Clásico con un fuerte interés por la producción audiovisual y la creación de contenido. Me gusta trabajar con cámaras, iluminación, audio y edición, especialmente en proyectos relacionados con la música y las artes.</p>
+<div class="skills"><div class="skill">Piano clásico & composición</div><div class="skill">Videografía</div><div class="skill">Grabación de audio</div><div class="skill">Edición de video</div><div class="skill">Corrección de color</div><div class="skill">Producción musical</div><div class="skill">Cámaras & óptica</div><div class="skill">Iluminación</div></div></div>
+</div></section>
+
+<section id="gear"><div class="wrap">
+<div class="head"><h2>Equipo & herramientas</h2><div class="num">03 / Gear</div></div>
+<div class="equipment">
+<div class="eq"><h3>Cámaras</h3><p>Sony FX30<br>Insta360 X5<br>DJI Osmo Pocket 3<br>GoPro HERO13</p></div>
+<div class="eq"><h3>Óptica</h3><p>Lentes para Sony FX30<br>Lente anamórfico SIRUI<br>Accesorios de cámara</p></div>
+<div class="eq"><h3>Audio</h3><p>Micrófonos DJI<br>AKG C314<br>Micrófonos para cámara</p></div>
+<div class="eq"><h3>Movimiento & aire</h3><p>DJI Avata 2<br>DJI Neo<br>Trípodes y accesorios</p></div>
+<div class="eq"><h3>Iluminación</h3><p>Equipo de iluminación<br>Soportes y accesorios</p></div>
+<div class="eq"><h3>Software</h3><p>Premiere Pro · Filmora<br>Ableton Live · Logic Pro<br>TouchDesigner — en aprendizaje</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="head"><h2>Más proyectos</h2><div class="num">04 / Archivo</div></div>
+<div class="grid"><article class="card"><div class="media placeholder">PLACEHOLDER</div><div class="title">Proyecto 05</div><div class="meta">Video / Música</div></article><article class="card"><div class="media placeholder">PLACEHOLDER</div><div class="title">Proyecto 06</div><div class="meta">Fotografía</div></article><article class="card"><div class="media placeholder">PLACEHOLDER</div><div class="title">Proyecto 07</div><div class="meta">Experimental</div></article></div>
+</div></section>
+
+<section id="contact"><div class="wrap contact"><div><div class="eyebrow">05 / Contacto</div><h2>Hagamos algo<br>juntos.</h2></div><div class="contact-info"><div>Emilio Andrés Fuentes Villarreal</div><div><a href="mailto:emilio1003fv@gmail.com">emilio1003fv@gmail.com</a></div><div><a href="tel:+5289381724327">938 172 4327</a></div><div>Monterrey, Nuevo León, México</div><br><div><a href="#">Instagram ↗</a></div><div><a href="#">YouTube ↗</a></div></div></div></section>
+</main>
+<footer class="wrap"><span>© 2026 Emilio Fuentes</span><span>Portfolio</span></footer>
+</body></html>
